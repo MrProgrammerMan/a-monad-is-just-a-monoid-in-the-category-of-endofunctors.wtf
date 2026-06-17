@@ -31,7 +31,11 @@ But really though, how hard can it be?
 - [ ] Package the software in nix
 - [ ] Figure out how to read files in a dir to get the content
 - [ ] Ask Claude to design the site
-- [ ] Learn what a monad is
+- [x] Learn what a monad is
 - [ ] Write the dialogue
 
 (yes, I bought a-monad-is-just-a-monoid-in-the-category-of-endofunctors.wtf for this project)
+
+## Log
+### 17.06.2026
+So I learned what a monad is. Good start.
