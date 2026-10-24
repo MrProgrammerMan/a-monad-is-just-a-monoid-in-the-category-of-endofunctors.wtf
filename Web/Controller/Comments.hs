@@ -11,8 +11,9 @@ instance Controller CommentsController where
         comments <- query @Comment |> fetch
         render IndexView { .. }
 
-    action NewCommentAction = do
+    action NewCommentAction { postId } = do
         let comment = newRecord
+                |> set #postId postId
         render NewView { .. }
 
     action ShowCommentAction { commentId } = do

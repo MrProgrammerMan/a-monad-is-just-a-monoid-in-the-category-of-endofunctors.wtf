@@ -10,6 +10,8 @@ instance View ShowView where
         <h1>{post.title}</h1>
         <p>{post.createdAt |> timeAgo}</p>
         <p>{post.body |> renderMarkdown}</p>
+
+        <a href={NewCommentAction post.id}>Add comment</a>
     |]
         where
             breadcrumb = renderBreadcrumb
