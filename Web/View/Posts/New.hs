@@ -1,5 +1,6 @@
 module Web.View.Posts.New where
 import Web.View.Prelude
+import System.Console.CmdArgs.Explicit (helpText)
 
 data NewView = NewView { post :: Post }
 
@@ -18,7 +19,7 @@ instance View NewView where
 renderForm :: Post -> Html
 renderForm post = formFor post [hsx|
     {(textField #title)}
-    {(textareaField #body)}
+    {(textareaField #body) { helpText = "You can use markdown here" } }
     {submitButton}
 
 |]
