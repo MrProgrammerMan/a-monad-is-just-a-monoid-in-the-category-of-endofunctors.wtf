@@ -20,6 +20,9 @@ instance Controller PostsController where
 
     action ShowPostAction { postId } = do
         post <- fetch postId
+        comments <- query @Comment
+            |> filterWhere (#postId, postId)
+            |> fetch
         render ShowView { .. }
 
     action EditPostAction { postId } = do
