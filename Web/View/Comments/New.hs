@@ -20,8 +20,7 @@ instance View NewView where
 
 renderForm :: Comment -> Html
 renderForm comment = formFor comment [hsx|
-    {- postId needs to be a selectField -}
-        {(textField #postId)}
+    {(hiddenField #postId)}
     {(textField #author)}
     {(textField #body)}
     {submitButton}
