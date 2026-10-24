@@ -6,11 +6,8 @@ data ShowView = ShowView { post :: Post }
 instance View ShowView where
     html ShowView { .. } = [hsx|
         {breadcrumb}
-        <h1>Show Post</h1>
-        <dl>
-            <dt>Title</dt><dd>{post.title}</dd>
-            <dt>Body</dt><dd>{post.body}</dd>
-        </dl>
+        <h1>{post.title}</h1>
+        <p>{post.body}</p>
 
     |]
         where
